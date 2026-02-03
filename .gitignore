@@ -1,0 +1,44 @@
+# Git ignore for Quiz Generator
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+.env
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+npm-debug.log*
+.npm
+
+# Storage (user data)
+storage/uploads/
+storage/faiss_index/
+storage/exams/
+storage/textbooks/
+storage/quizzes/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+server.log
+
+# Build output
+frontend/dist/

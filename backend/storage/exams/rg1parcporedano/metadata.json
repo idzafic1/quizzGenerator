@@ -1,0 +1,33 @@
+{
+  "name": "RG1parcPoredano",
+  "original_filename": "RG1parcPoredano.pdf",
+  "upload_date": "2026-02-03T20:30:32.304874",
+  "question_types": [
+    {
+      "type": "multiple_choice",
+      "percentage": 0
+    },
+    {
+      "type": "true/false",
+      "percentage": 0
+    },
+    {
+      "type": "short_answer",
+      "percentage": 0
+    },
+    {
+      "type": "essay",
+      "percentage": 0
+    },
+    {
+      "type": "fill_in_blank",
+      "percentage": 0
+    }
+  ],
+  "difficulty_distribution": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+  },
+  "text_length": 118
+}

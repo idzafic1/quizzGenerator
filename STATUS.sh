@@ -1,0 +1,17 @@
+#!/bin/bash
+
+echo "🎓 Quiz Generator - Ready to Use!"
+echo "=================================="
+echo ""
+echo "✅ OCR support enabled for scanned PDFs"
+echo "✅ Multi-language support (Serbian, Croatian, English)"
+echo "✅ Gemini API configured with fallback"
+echo ""
+echo "📝 Your textbook is already loaded (68 chunks)"
+echo ""
+echo "🌐 Frontend: http://localhost:5173"
+echo "🔧 Backend API: http://localhost:8000"
+echo "📚 API Docs: http://localhost:8000/docs"
+echo ""
+echo "Upload your scanned exam PDF - OCR will process it automatically!"
+echo ""

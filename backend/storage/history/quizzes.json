@@ -1,0 +1,582 @@
+[
+  {
+    "id": 1,
+    "created_at": "2026-02-03T19:42:31.346327",
+    "num_questions": 5,
+    "config": {},
+    "questions": [
+      {
+        "question": "\u0160ta je histogram u kontekstu analize slike?",
+        "type": "multiple_choice",
+        "difficulty": "easy",
+        "options": [
+          "Alat za rotiranje kamere i rendanje scene.",
+          "Jednostavna statistika koja ka\u017ee koliko se piksela odre\u0111ene boje nalazi na slici.",
+          "Postavka za balansiranje intenziteta glavnog i fill svjetla."
+        ],
+        "correct_answer": "Jednostavna statistika koja ka\u017ee koliko se piksela odre\u0111ene boje nalazi na slici.",
+        "explanation": "Prema Source Chunk 1, histogram je jednostavna statistika koja ka\u017ee koliko se piksela odre\u0111ene boje nalazi na slici.",
+        "source_chunk_index": 1
+      },
+      {
+        "question": "Koja se tastaturna pre\u010dica koristi za vra\u0107anje 3D kursora u centar koordinatnog sistema (po\u010detnu poziciju)?",
+        "type": "multiple_choice",
+        "difficulty": "medium",
+        "options": [
+          "Num0",
+          "SHIFT+F",
+          "SHIFT+S"
+        ],
+        "correct_answer": "SHIFT+S",
+        "explanation": "Source Chunk 3 navodi da se vra\u0107anje kursora u po\u010detnu poziciju radi tako \u0161to se pritisne SHIFT+S i odabere opcija 'Cursor to center'.",
+        "source_chunk_index": 3
+      },
+      {
+        "question": "Prema analizi histograma, \u0161ta ukazuje na to da je objekat previ\u0161e osvjetljen (over-lit)?",
+        "type": "multiple_choice",
+        "difficulty": "hard",
+        "options": [
+          "Histogram postepeno pada prema kraju.",
+          "Veliki dio dijagrama gdje se nalaze svjetle boje nije zastupljen na slici.",
+          "Funkcija histograma u djelu gdje se nalaze svjetli regioni uzasi\u0107enju (zaravnjena je pri kraju)."
+        ],
+        "correct_answer": "Funkcija histograma u djelu gdje se nalaze svjetli regioni uzasi\u0107enju (zaravnjena je pri kraju).",
+        "explanation": "Source Chunk 4 obja\u0161njava da je pokazatelj previ\u0161e osvjetljenog objekta to \u0161to funkcija histograma u dijelu gdje se nalaze svjetli regioni uzasi\u0107enju, odnosno zaravnjena je pri kraju, \u0161to zna\u010di da postoji dosta piksela s najsvjetlijom mogu\u0107om bojom.",
+        "source_chunk_index": 4
+      },
+      {
+        "question": "Koja je svrha postavljanja Glavnog svjetla (Key Light) u sceni prema postavci tri potrebna svjetla?",
+        "type": "multiple_choice",
+        "difficulty": "easy",
+        "options": [
+          "Ubla\u017eiti o\u0161tre sjene.",
+          "U\u010diniti objekt vidljivim.",
+          "Definisati svijetli rub objekta i ista\u0107i ga od pozadine."
+        ],
+        "correct_answer": "U\u010diniti objekt vidljivim.",
+        "explanation": "Source Chunk 4 navodi da je svrha Glavnog svjetla u\u010diniti objekte vidljivim.",
+        "source_chunk_index": 4
+      },
+      {
+        "question": "Objasnite klju\u010dnu razliku izme\u0111u objekata modeliranih putem krivih (Curves) i standardnih mesh objekata u Blenderu.",
+        "type": "short_answer",
+        "difficulty": "medium",
+        "options": null,
+        "correct_answer": "Krive su objekti koji imaju ta\u010dnu matemati\u010dku funkciju i nisu opisani putem diskretnih ta\u010daka, za razliku od standardnih mesh objekata.",
+        "explanation": "Source Chunk 2 defini\u0161e krive kao objekte u Blenderu koji imaju svoju ta\u010dnu matemati\u010dku funkciju i nisu opisani putem diskretnih ta\u010daka poput standardnih mesh objekata.",
+        "source_chunk_index": 2
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "created_at": "2026-02-03T19:58:04.381767",
+    "num_questions": 15,
+    "config": {},
+    "questions": [
+      {
+        "question": "\u0160ta je histogram?",
+        "type": "multiple_choice",
+        "difficulty": "easy",
+        "options": [
+          "Matemati\u010dka funkcija koja opisuje krive objekte.",
+          "Statistika koja pokazuje koliko se piksela odre\u0111ene boje nalazi na slici.",
+          "Alat za pomjeranje 3D kursora u centar scene.",
+          "Dugme za rendering preko osobina objekata."
+        ],
+        "correct_answer": "Statistika koja pokazuje koliko se piksela odre\u0111ene boje nalazi na slici.",
+        "explanation": "Histogram je jednostavna statistika koja ka\u017ee koliko se piksela odre\u0111ene boje nalazi na slici. (Source Chunk 1)",
+        "source_chunk_index": 1,
+        "source_info": {
+          "style_from": "Default Style",
+          "content_from": "Default Textbook"
+        }
+      },
+      {
+        "question": "Koja je primarna svrha Glavnog svjetla u sceni sa tri svjetla?",
+        "type": "multiple_choice",
+        "difficulty": "easy",
+        "options": [
+          "Ubla\u017eavanje o\u0161trih sjenki.",
+          "Definisanje svijetlog ruba objekta.",
+          "U\u010diniti objekte vidljivim."
+        ],
+        "correct_answer": "U\u010diniti objekte vidljivim.",
+        "explanation": "Tri potrebna svjetla postavljaju se kako bi se: 1. U\u010dinili objekti vidljivim (Glavno svjetlo). (Source Chunk 4)",
+        "source_chunk_index": 4,
+        "source_info": {
+          "style_from": "Default Style",
+          "content_from": "Default Textbook"
+        }
+      },
+      {
+        "question": "Koja je primarna uloga Fillsvjetla?",
+        "type": "multiple_choice",
+        "difficulty": "easy",
+        "options": [
+          "Da istakne granice objekata od pozadine.",
+          "Da ubla\u017ei o\u0161tre sjene i omogu\u0107i blage prelaze osvijetljenosti.",
+          "Da postavi objekat pod uglom od 45\u00b0 u odnosu na kameru."
+        ],
+        "correct_answer": "Da ubla\u017ei o\u0161tre sjene i omogu\u0107i blage prelaze osvijetljenosti.",
+        "explanation": "Uloga fillsvjetla je da ubla\u017ei uticaj glavnog svjetla kako sjene ne bi bile o\u0161tre i kako bi prelazi osvjeljenosti bili blagi. (Source Chunk 2). Tako\u0111er: 2. Ubla\u017eile o\u0161tre sjene (Fillsvjetlo) (Source Chunk 4).",
+        "source_chunk_index": 2,
+        "source_info": {
+          "style_from": "Default Style",
+          "content_from": "Default Textbook"
+        }
+      },
+      {
+        "question": "Koja je funkcija Pozadinskog svjetla u postavi tri svjetla?",
+        "type": "multiple_choice",
+        "difficulty": "easy",
+        "options": [
+          "Da obasjava svijetli rub oko objekta, izdvajaju\u0107i ga od okoline.",
+          "Da se postavi ispred objekta i zaklapa ugao od 45\u00b0.",
+          "Da ima najja\u010di intenzitet u sceni."
+        ],
+        "correct_answer": "Da obasjava svijetli rub oko objekta, izdvajaju\u0107i ga od okoline.",
+        "explanation": "Pozadinsko svjetlo obasjava svijetli rub oko objekta time ga izdvaja od okoline (Slika 10). (Source Chunk 2). Tako\u0111er: 3. Defini\u0161e svijetli rub objekata i istakne ih od pozadine (Pozadinsko svjetlo) (Source Chunk 4).",
+        "source_chunk_index": 2,
+        "source_info": {
+          "style_from": "Default Style",
+          "content_from": "Default Textbook"
+        }
+      },
+      {
+        "question": "Koji taster u Blenderu se koristi za ulazak u pogled kroz kameru?",
+        "type": "multiple_choice",
+        "difficulty": "easy",
+        "options": [
+          "SHIFT+F",
+          "Num0",
+          "Num7"
+        ],
+        "correct_answer": "Num0",
+        "explanation": "Kameru namje\u0161tamo tako \u0161to odemo u pogled kroz kameru (Num0) i pritisnemo SHIFT+F. (Source Chunk 1)",
+        "source_chunk_index": 1,
+        "source_info": {
+          "style_from": "Default Style",
+          "content_from": "Default Textbook"
+        }
+      },
+      {
+        "question": "Koliki ugao pribli\u017eno zaklapaju Glavno svjetlo i Fillsvjetlo?",
+        "type": "multiple_choice",
+        "difficulty": "medium",
+        "options": [
+          "Oko 45\u00b0",
+          "Oko 90\u00b0",
+          "Oko 180\u00b0"
+        ],
+        "correct_answer": "Oko 90\u00b0",
+        "explanation": "Fillsvjetlo: Saglavnim svjetlom zaklapaugao oko 90\u00b0 (slika 7). (Source Chunk 2)",
+        "source_chunk_index": 2,
+        "source_info": {
+          "style_from": "Default Style",
+          "content_from": "Default Textbook"
+        }
+      },
+      {
+        "question": "Koji taster na tastaturi se koristi za otvaranje dijela korisni\u010dkog interfejsa za transformacije?",
+        "type": "multiple_choice",
+        "difficulty": "easy",
+        "options": [
+          "SHIFT+D",
+          "N",
+          "Num5"
+        ],
+        "correct_answer": "N",
+        "explanation": "Navedeno mo\u017eemo unijeti u dio korisni\u010dkog interfejsa za transformacije (slovo N na tastaturi). (Source Chunk 3)",
+        "source_chunk_index": 3,
+        "source_info": {
+          "style_from": "Default Style",
+          "content_from": "Default Textbook"
+        }
+      },
+      {
+        "question": "\u0160ta je pokazatelj da je objekat previ\u0161e osvijetljen na histogramu?",
+        "type": "multiple_choice",
+        "difficulty": "medium",
+        "options": [
+          "Funkcija histograma u dijelu gdje se nalaze svijetli regioni je u zasi\u0107enju (zaravnjen pri kraju).",
+          "Histogram postepeno pada prema kraju.",
+          "Veliki dio dijagrama gdje se nalaze svijetle boje nije zastupljen na slici."
+        ],
+        "correct_answer": "Funkcija histograma u dijelu gdje se nalaze svijetli regioni je u zasi\u0107enju (zaravnjen pri kraju).",
+        "explanation": "Pokazatelj da je objekat previ\u0161e osvjetljen je to \u0161to funkcija histograma u djelu gdje se nalaze svjetli regioni u zasi\u0107enju. (Source Chunk 4)",
+        "source_chunk_index": 4,
+        "source_info": {
+          "style_from": "Default Style",
+          "content_from": "Default Textbook"
+        }
+      },
+      {
+        "question": "Koji je cilj postavljanja svjetla u sceni u pogledu raspona boja?",
+        "type": "multiple_choice",
+        "difficulty": "medium",
+        "options": [
+          "Da objekti budu tako jako osvjetljeni da imaju konturu.",
+          "Da se na krajnjoj slici nalazi raspon boja od crne do bijele, takav da su regioni sa apsolutnom bijelom i crnom bojom eliminisani.",
+          "Da se histogram zaravni na kraju svijetlog regiona."
+        ],
+        "correct_answer": "Da se na krajnjoj slici nalazi raspon boja od crne do bijele, takav da su regioni sa apsolutnom bijelom i crnom bojom eliminisani.",
+        "explanation": "Potrebno je postaviti svjetlo tako da se na krajnjoj slici nalazi raspon boja od crne do bijele, takav da su regioni sa apsolutnom bijelom i crnom bojom eliminisani. (Source Chunk 1)",
+        "source_chunk_index": 1,
+        "source_info": {
+          "style_from": "Default Style",
+          "content_from": "Default Textbook"
+        }
+      },
+      {
+        "question": "Koju kombinaciju tastera i opciju treba koristiti za vra\u0107anje 3D kursora u po\u010detnu poziciju (centar koordinatnog sistema)?",
+        "type": "multiple_choice",
+        "difficulty": "medium",
+        "options": [
+          "Num0 i SHIFT+F.",
+          "SHIFT+S i opcija 'Cursortocenter'.",
+          "SHIFT+D i opcija 'Cursortocenter'."
+        ],
+        "correct_answer": "SHIFT+S i opcija 'Cursortocenter'.",
+        "explanation": "Za vra\u0107anje 3D kursora u po\u010detnu poziciju radi se tako \u0161to pritisnemo SHIFT+S i odaberemo opciju \u201cCursortocenter\u201d. (Source Chunk 3)",
+        "source_chunk_index": 3,
+        "source_info": {
+          "style_from": "Default Style",
+          "content_from": "Default Textbook"
+        }
+      },
+      {
+        "question": "Koja je klju\u010dna karakteristika Krivih (Curves) objekata u Blenderu u pore\u0111enju sa standardnim mesh objektima?",
+        "type": "multiple_choice",
+        "difficulty": "hard",
+        "options": [
+          "Krive su opisane putem diskretnih ta\u010daka i slu\u017ee za modeliranje savr\u0161enih uglova.",
+          "Krive imaju svoju ta\u010dnu matemati\u010dku funkciju i nisu opisane putem diskretnih ta\u010daka.",
+          "Krive su slabijeg intenziteta i nalaze se nasuprotnoj strani od glavnog objekta."
+        ],
+        "correct_answer": "Krive imaju svoju ta\u010dnu matemati\u010dku funkciju i nisu opisane putem diskretnih ta\u010daka.",
+        "explanation": "Krive su objekti u Blenderu koji imaju svoju ta\u010dnu matemati\u010dku funkciju i nisu opisani putem diskretnih ta\u010daka poput standardnih mesh objekata. (Source Chunk 2)",
+        "source_chunk_index": 2,
+        "source_info": {
+          "style_from": "Default Style",
+          "content_from": "Default Textbook"
+        }
+      },
+      {
+        "question": "Koji 'Num' taster se koristi za prelazak u Topview pogled prilikom preciznog poravnavanja objekata?",
+        "type": "multiple_choice",
+        "difficulty": "easy",
+        "options": [
+          "Num1",
+          "Num5",
+          "Num7"
+        ],
+        "correct_answer": "Num7",
+        "explanation": "Kako bi poravnali nogu stola po X i Y osi prebacimo pogled u Topview (Num7). (Source Chunk 3)",
+        "source_chunk_index": 3,
+        "source_info": {
+          "style_from": "Default Style",
+          "content_from": "Default Textbook"
+        }
+      },
+      {
+        "question": "Objasnite ulogu svjetla i sjene u sceni u smislu dinamike i dubine.",
+        "type": "short_answer",
+        "difficulty": "medium",
+        "options": null,
+        "correct_answer": "Svjetlo i sjena imaju zna\u010dajnu ulogu u tome da li \u0107e scena imati potrebnu dinamiku, da li \u0107e objekti biti istaknuti u odnosu na pozadinu, da li \u0107e bitni objekti biti istaknuti od ostalih, te da li \u0107e se vidjeti dubina ('tre\u0107a dimenzija' u 2D slici).",
+        "explanation": "Svjetlo i sjena imaju zna\u010dajnu ulogu u tome da li \u0107e scena imati potrebnu dinamiku, da li \u0107e objekti biti istaknuti u odnosu na pozadinu, da li \u0107e bitni objekti biti istaknuti od ostalih, da li \u0107e se vidjeti dubina ('tre\u0107a dimenzija' u 2D slici) itd. (Source Chunk 1)",
+        "source_chunk_index": 1,
+        "source_info": {
+          "style_from": "Default Style",
+          "content_from": "Default Textbook"
+        }
+      },
+      {
+        "question": "Nakon ulaska u pogled kroz kameru (Num0) i pritiska SHIFT+F u Blenderu, kako se pomjera i rotira kamera?",
+        "type": "short_answer",
+        "difficulty": "hard",
+        "options": null,
+        "correct_answer": "Kamera se pomjera strelicama, a rotira mi\u0161em. Kada je korisnik zadovoljan pozicijom, pritisne se lijevi klik mi\u0161a.",
+        "explanation": "Pomjeramo kameru strelicama, a rotiramo mi\u0161em, kada smo zadovoljni sa pozicijom kamere pritisnemo lijevi klik mi\u0161a. (Source Chunk 1)",
+        "source_chunk_index": 1,
+        "source_info": {
+          "style_from": "Default Style",
+          "content_from": "Default Textbook"
+        }
+      },
+      {
+        "question": "Opi\u0161ite kako se provjeravaju stvarne dimenzije fotografije u Windows Exploreru prije kreiranja ravni za teksturu.",
+        "type": "short_answer",
+        "difficulty": "hard",
+        "options": null,
+        "correct_answer": "Dimenzije se provjeravaju tako \u0161to se klikne desni klik na fajl slike u Windows Exploreru i odaberu properties (osobine).",
+        "explanation": "Trebamo pogledati stvarne dimenzije fotografije. To mo\u017eete uraditi tako \u0161to kliknete desni klik na fajl slike u Windows Exploreru i odaberete properties. (Source Chunk 3)",
+        "source_chunk_index": 3,
+        "source_info": {
+          "style_from": "Default Style",
+          "content_from": "Default Textbook"
+        }
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "created_at": "2026-02-03T20:01:34.927732",
+    "num_questions": 5,
+    "config": {},
+    "questions": [
+      {
+        "question": "Koja je primarna uloga Glavnog svjetla (Key light) u postavljanju scene sa tri svjetla?",
+        "type": "multiple_choice",
+        "difficulty": "easy",
+        "options": [
+          "Da ubla\u017ei o\u0161tre sjene.",
+          "Da u\u010dini objekte vidljivim.",
+          "Da definira svijetli rub objekta."
+        ],
+        "correct_answer": "Da u\u010dini objekte vidljivim.",
+        "explanation": "Prema Source Chunk 4, svrha Glavnog svjetla je da u\u010dini objekte vidljivim (U\u010diniliobjektividljivim(Glavnosvjetlo)).",
+        "source_chunk_index": 4,
+        "source_info": {
+          "style_from": "Default Style",
+          "content_from": "Default Textbook"
+        }
+      },
+      {
+        "question": "Koju kombinaciju tipki koristimo za vra\u0107anje 3D kursora na po\u010detnu poziciju (u centar koordinatnog sistema)?",
+        "type": "multiple_choice",
+        "difficulty": "medium",
+        "options": [
+          "Num0",
+          "SHIFT+D",
+          "SHIFT+S i odabir opcije \u201cCursor to center\u201d"
+        ],
+        "correct_answer": "SHIFT+S i odabir opcije \u201cCursor to center\u201d",
+        "explanation": "Source Chunk 3 navodi: 'toradimotako\u0161topritisnemoSHIFT+Siodaberemo opciju\u201cCursortocenter\u201d.'",
+        "source_chunk_index": 3,
+        "source_info": {
+          "style_from": "Default Style",
+          "content_from": "Default Textbook"
+        }
+      },
+      {
+        "question": "Koji je tipi\u010dan ugao koji Glavno svjetlo (Key light) zaklapu u odnosu na Kameru i objekat?",
+        "type": "multiple_choice",
+        "difficulty": "medium",
+        "options": [
+          "Oko 90\u00b0",
+          "Oko 45\u00b0",
+          "Oko 180\u00b0"
+        ],
+        "correct_answer": "Oko 45\u00b0",
+        "explanation": "Source Chunk 4 navodi da se Glavno svjetlo 'obi\u010dno zaklapaugaood45\u00b0uodnosunakameuiobjekat'.",
+        "source_chunk_index": 4,
+        "source_info": {
+          "style_from": "Default Style",
+          "content_from": "Default Textbook"
+        }
+      },
+      {
+        "question": "\u0160ta je histogram u kontekstu analize slike?",
+        "type": "multiple_choice",
+        "difficulty": "easy",
+        "options": [
+          "Alat za rotiranje objekata.",
+          "Jednostavna statistika koja ka\u017ee koliko se piksela odre\u0111ene boje nalazi na slici.",
+          "Metoda za osvjetljenje scene."
+        ],
+        "correct_answer": "Jednostavna statistika koja ka\u017ee koliko se piksela odre\u0111ene boje nalazi na slici.",
+        "explanation": "Source Chunk 1 definira histogram: 'Histogramjejednostavnastatistikakojaka\u017eekolikosepiksela odre\u0111enebojenalazinaslici.'",
+        "source_chunk_index": 1,
+        "source_info": {
+          "style_from": "Default Style",
+          "content_from": "Default Textbook"
+        }
+      },
+      {
+        "question": "Kako se na histogramu prepoznaje da je objekat previ\u0161e osvjetljen (over-lit)?",
+        "type": "short_answer",
+        "difficulty": "hard",
+        "options": null,
+        "correct_answer": "Funkcija histograma se nalazi u zasi\u0107enju u dijelu gdje se nalaze svijetli regioni, \u0161to rezultira time da je histogram zaravnjen pri kraju, ukazuju\u0107i na postojanje mnogo piksela sa najsvjetlijom mogu\u0107om bojom.",
+        "explanation": "Source Chunk 4 opisuje previ\u0161e osvjetljen objekat: 'Pokazateljdajeobjekatprevi\u0161eosvjetljenjeto\u0161tofunkcijahistogramau djelugdjesenalazesvjetliregioniuzasi\u0107enju... histogramuovomslu\u010daju zaravnjenprikraju.'",
+        "source_chunk_index": 4,
+        "source_info": {
+          "style_from": "Default Style",
+          "content_from": "Default Textbook"
+        }
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "created_at": "2026-02-03T20:06:44.075467",
+    "num_questions": 5,
+    "config": {},
+    "questions": [
+      {
+        "question": "\u0160to je uloga fillsvjetla u standardnoj postavci scene s tri svjetla?",
+        "type": "multiple_choice",
+        "difficulty": "easy",
+        "options": [
+          "Da u\u010dini objekt vidljivim.",
+          "Da definira svijetli rub objekta i istakne ga od pozadine.",
+          "Da ubla\u017ei o\u0161tre sjene."
+        ],
+        "correct_answer": "Da ubla\u017ei o\u0161tre sjene.",
+        "explanation": "Prema Source Chunk 4, jedna od tri potrebne svrhe svjetala je 'Ubla\u017eile o\u0161tre sjene (Fillsvjetlo)'.",
+        "source_chunk_index": 4,
+        "source_info": {
+          "style_from": "Default Style",
+          "content_from": "Default Textbook"
+        }
+      },
+      {
+        "question": "Koji se klju\u010d koristi za otvaranje dijela korisni\u010dkog interfejsa za transformacije objekata u Blenderu?",
+        "type": "multiple_choice",
+        "difficulty": "easy",
+        "options": [
+          "SHIFT+S",
+          "Slovo N na tastaturi",
+          "Num 7"
+        ],
+        "correct_answer": "Slovo N na tastaturi",
+        "explanation": "Source Chunk 3 navodi: 'Navedeno mo\u017eemo unijeti u dio korisni\u010dkog interfejsa za transformacije (slovo N na tastaturi).'",
+        "source_chunk_index": 3,
+        "source_info": {
+          "style_from": "Default Style",
+          "content_from": "Default Textbook"
+        }
+      },
+      {
+        "question": "Kako se rotira kamera nakon \u0161to se u\u0111e u pogled kroz kameru (Num0) i pritisne SHIFT+F?",
+        "type": "multiple_choice",
+        "difficulty": "medium",
+        "options": [
+          "Strelicama",
+          "Mi\u0161em",
+          "Pritiskom na lijevi klik mi\u0161a"
+        ],
+        "correct_answer": "Mi\u0161em",
+        "explanation": "Source Chunk 1 obja\u0161njava: 'Pomjeramo kameru strelicama, a rotiramo mi\u0161em, kada smo zadovoljni sa pozicijom kamere pritisnemo lijevi klik mi\u0161a.'",
+        "source_chunk_index": 1,
+        "source_info": {
+          "style_from": "Default Style",
+          "content_from": "Default Textbook"
+        }
+      },
+      {
+        "question": "Koja karakteristika histograma ukazuje na to da je objekt na slici previ\u0161e osvjetljen?",
+        "type": "short_answer",
+        "difficulty": "hard",
+        "options": null,
+        "correct_answer": "Funkcija histograma u dijelu gdje se nalaze svijetli regioni uzasi\u0107enju (zaravnjen je pri kraju).",
+        "explanation": "Source Chunk 4 navodi: 'Pokazatelj da je objekat previ\u0161e osvjetljen je to \u0161to funkcija histograma u djelu gdje se nalaze svijetli regioni uzasi\u0107enju... histogram u ovom slu\u010daju zaravnjen pri kraju.'",
+        "source_chunk_index": 4,
+        "source_info": {
+          "style_from": "Default Style",
+          "content_from": "Default Textbook"
+        }
+      },
+      {
+        "question": "Koja je temeljna razlika u definiranju 'krivih' (Curves) u odnosu na standardne 'mesh' objekte u Blenderu?",
+        "type": "multiple_choice",
+        "difficulty": "medium",
+        "options": [
+          "Krive su opisane diskretnim ta\u010dkama, dok mesh objekti imaju matemati\u010dku funkciju.",
+          "Krive su objekti koji imaju svoju ta\u010dnu matemati\u010dku funkciju i nisu opisani putem diskretnih ta\u010daka, za razliku od standardnih mesh objekata.",
+          "Krive se koriste samo za ravne objekte, dok se mesh objekti koriste za savijene objekte."
+        ],
+        "correct_answer": "Krive su objekti koji imaju svoju ta\u010dnu matemati\u010dku funkciju i nisu opisani putem diskretnih ta\u010daka, za razliku od standardnih mesh objekata.",
+        "explanation": "Source Chunk 2 definira krive: 'Krive su objekti u Blenderu koji imaju svoju ta\u010dnu matemati\u010dku funkciju i nisu opisani putem diskretnih ta\u010daka poput standardnih mesh objekata.'",
+        "source_chunk_index": 2,
+        "source_info": {
+          "style_from": "Default Style",
+          "content_from": "Default Textbook"
+        }
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "created_at": "2026-02-03T20:28:33.861089",
+    "num_questions": 5,
+    "config": {},
+    "questions": [
+      {
+        "question": "Koja je glavna osobina 'samosli\u010dnosti' (samosli\u010dnost) u svijetu fraktala?",
+        "type": "short_answer",
+        "difficulty": "easy",
+        "options": null,
+        "correct_answer": "Samosli\u010dnost je osobina koja pripada nekom oblicima koji, kada su uve\u0107ani, ponavljaju isti detalj koji sadr\u017ei originalni oblik.",
+        "explanation": "Definicija samosli\u010dnosti je data u Source Chunk 0.",
+        "source_chunk_index": 0,
+        "source_info": {
+          "style_from": "RG2parcPoredano",
+          "content_from": "KNJIGA - Kompjuterska_grafika"
+        }
+      },
+      {
+        "question": "Iskusni korisnici \u017eele da imaju interfejs pod kontrolom i ne vole iznena\u0111enja i promjene u poznatim pona\u0161anjima. Ovaj princip se naziva 'Smanjiti optere\u0107enje kratkoro\u010dne memorije'. (TRUE/FALSE)",
+        "type": "true/false",
+        "difficulty": "medium",
+        "options": [
+          "TRUE",
+          "FALSE"
+        ],
+        "correct_answer": "FALSE",
+        "explanation": "Ovaj princip se naziva 'Podr\u017eati internu poziciju kontrole'. 'Smanjiti optere\u0107enje kratkoro\u010dne memorije' odnosi se na prikazivanje sedam \u00b1 dva komada informacije. (Source Chunk 1)",
+        "source_chunk_index": 1,
+        "source_info": {
+          "style_from": "RG2parcPoredano",
+          "content_from": "KNJIGA - Kompjuterska_grafika"
+        }
+      },
+      {
+        "question": "Navedite tri ograni\u010denja koja se moraju uzeti u obzir pri dizajniranju interfejsa za djecu, prema tekstu.",
+        "type": "short_answer",
+        "difficulty": "hard",
+        "options": null,
+        "correct_answer": "Ograni\u010denja kod djece su: nizak nivo spretnosti (bez povla\u010denja mi\u0161a, duplog klika, malih ciljeva itd.), nizak nivo apstrakcije (bez kompleksnih re\u010denica) i kratak period pa\u017enje.",
+        "explanation": "Source Chunk 2 detaljno navodi ograni\u010denja kod djece.",
+        "source_chunk_index": 2,
+        "source_info": {
+          "style_from": "RG2parcPoredano",
+          "content_from": "KNJIGA - Kompjuterska_grafika"
+        }
+      },
+      {
+        "question": "Koji je standardni pristup za rje\u0161avanje problema lo\u0161e alokacije memorije kada su dva susjedna elementa u jednoj koloni razdvojena za Nx elemenata u memoriji u tradicionalnom 2D nizu?",
+        "type": "multiple_choice",
+        "difficulty": "medium",
+        "options": [
+          "Kori\u0161tenje voksel mre\u017ee",
+          "Kori\u0161tenje 'plo\u010dica' (tiles)",
+          "Primjena Phong sjen\u010denja",
+          "Kori\u0161tenje formule index = x + Nxy"
+        ],
+        "correct_answer": "Kori\u0161tenje 'plo\u010dica' (tiles)",
+        "explanation": "Standardno rje\u0161enje za ovaj problem je kori\u0161tenje 'plo\u010dica' (tiles) da bi se \u0161to vi\u0161e izjedna\u010dila alokacija memorije za redove i kolone. (Source Chunk 3)",
+        "source_chunk_index": 3,
+        "source_info": {
+          "style_from": "RG2parcPoredano",
+          "content_from": "KNJIGA - Kompjuterska_grafika"
+        }
+      },
+      {
+        "question": "Najrasprostranjeniji metodi za sjen\u010denje, razvijeni 1970-tih i raspolo\u017eivi u ve\u0107ini grafi\u010dkih biblioteka, su difuzno i ________ sjen\u010denje.",
+        "type": "fill-in-blank",
+        "difficulty": "easy",
+        "options": null,
+        "correct_answer": "Phong",
+        "explanation": "Source Chunk 3 navodi da su najrasprostranjeniji metodi za sjen\u010denje difuzno i Phong sjen\u010denje.",
+        "source_chunk_index": 3,
+        "source_info": {
+          "style_from": "RG2parcPoredano",
+          "content_from": "KNJIGA - Kompjuterska_grafika"
+        }
+      }
+    ]
+  }
+]

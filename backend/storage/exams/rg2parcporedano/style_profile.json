@@ -1,0 +1,48 @@
+{
+  "question_types": [
+    {
+      "type": "multiple_choice",
+      "percentage": 0
+    },
+    {
+      "type": "short_answer",
+      "percentage": 0
+    },
+    {
+      "type": "essay",
+      "percentage": 0
+    },
+    {
+      "type": "true/false",
+      "percentage": 0
+    },
+    {
+      "type": "fill-in-blank",
+      "percentage": 0
+    }
+  ],
+  "difficulty_distribution": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+  },
+  "cognitive_levels": [
+    {
+      "level": "recall",
+      "percentage": 0
+    },
+    {
+      "level": "comprehension",
+      "percentage": 0
+    },
+    {
+      "level": "application",
+      "percentage": 0
+    },
+    {
+      "level": "analysis",
+      "percentage": 0
+    }
+  ],
+  "style_notes": "The provided text consists entirely of metadata ('Scanned by CamScanner') and contains no actual exam questions, instructions, or content. Therefore, analysis of question types, difficulty, cognitive levels, tone, or phrasing patterns is impossible."
+}

@@ -1,0 +1,102 @@
+# Sample Exam: Photosynthesis Quiz
+
+Name: _______________ Date: _______________
+
+## Instructions
+Answer all questions. Show your work where applicable.
+
+---
+
+### Question 1 (Easy - Multiple Choice)
+What is the primary function of chlorophyll in photosynthesis?
+
+A) To store glucose
+B) To absorb light energy
+C) To produce oxygen directly
+D) To fix carbon dioxide
+
+**Points: 2**
+
+---
+
+### Question 2 (Easy - True/False)
+True or False: Photosynthesis occurs only in the presence of light.
+
+**Points: 1**
+
+---
+
+### Question 3 (Medium - Short Answer)
+Write the balanced chemical equation for photosynthesis. Be sure to include all reactants and products.
+
+**Points: 3**
+
+---
+
+### Question 4 (Medium - Multiple Choice)
+Where do the light-independent reactions (Calvin cycle) take place?
+
+A) Thylakoid membrane
+B) Stroma
+C) Outer chloroplast membrane
+D) Cytoplasm
+
+**Points: 2**
+
+---
+
+### Question 5 (Medium - Short Answer)
+List three environmental factors that affect the rate of photosynthesis and briefly explain how each one influences the process.
+
+**Points: 6**
+
+---
+
+### Question 6 (Hard - Short Answer)
+Explain the difference between chlorophyll a and chlorophyll b in terms of their function and light absorption properties.
+
+**Points: 5**
+
+---
+
+### Question 7 (Hard - Essay)
+Describe how photosynthesis contributes to the global carbon cycle and explain why deforestation poses a threat to this process. Include specific examples in your answer.
+
+**Points: 8**
+
+---
+
+### Question 8 (Easy - Fill in the Blank)
+The two main stages of photosynthesis are the ____________ reactions and the ____________ cycle.
+
+**Points: 2**
+
+---
+
+### Question 9 (Medium - Multiple Choice)
+Which of the following is NOT a product of the light-dependent reactions?
+
+A) Oxygen
+B) ATP
+C) Glucose
+D) NADPH
+
+**Points: 2**
+
+---
+
+### Question 10 (Hard - Application)
+A plant is placed in an environment with normal light but very low CO₂ concentration (0.01% instead of the normal 0.04%). Predict what will happen to the rate of photosynthesis and explain your reasoning using your knowledge of the Calvin cycle.
+
+**Points: 7**
+
+---
+
+**Total Points: 38**
+
+**Grading Scale:**
+- A: 34-38 points
+- B: 30-33 points  
+- C: 26-29 points
+- D: 20-25 points
+- F: Below 20 points
